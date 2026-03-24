@@ -1,0 +1,7 @@
+.dashboard-page {
+  width: 100%;
+}
+
+.dashboard-page .card {
+  border-radius: 1rem;
+}

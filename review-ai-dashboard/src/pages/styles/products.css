@@ -1,0 +1,11 @@
+.products-page {
+  width: 100%;
+}
+
+.products-page .card {
+  border-radius: 1rem;
+}
+
+.products-page img {
+  display: block;
+}
